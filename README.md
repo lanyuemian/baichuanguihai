@@ -10,7 +10,7 @@
 
 [![站点](https://img.shields.io/badge/门户-www.baichuanguihai.com-1f6feb?style=flat-square)](https://www.baichuanguihai.com)
 [![API](https://img.shields.io/badge/API-api.xhspublish.me-2dd4bf?style=flat-square)](https://api.xhspublish.me)
-[![状态](https://img.shields.io/badge/%2Fready-200%20ok-3fb950?style=flat-square)](https://api.xhspublish.me/ready)
+[![运行状态](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.xhspublish.me%2Fready&query=ready&label=%E8%BF%90%E8%A1%8C%E7%8A%B6%E6%80%81&color=3fb950&style=flat-square)](https://api.xhspublish.me/ready)
 [![模型](https://img.shields.io/badge/模型广场-24%20models-58a6ff?style=flat-square)](https://api.xhspublish.me/model-plaza)
 
 [快速开始](#快速开始) · [模型与价格](#模型与价格) · [接入方式](#接入方式) · [常见问题](#常见问题) · [接口与限额](docs/API.md)
