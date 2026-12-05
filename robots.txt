@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yumiao8.github.io/baichuanguihai/sitemap.xml

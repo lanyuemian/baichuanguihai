@@ -1,0 +1,43 @@
+name: refresh-models
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch model plaza snapshot
+        run: |
+          set -euo pipefail
+          mkdir -p data
+          stamp=$(date -u +%Y%m%d)
+          curl -fsS --max-time 60 \
+            "https://api.xhspublish.me/api/v1/model-plaza" \
+            -o "data/model-plaza-${stamp}.json"
+
+      - name: Summarize
+        run: |
+          set -euo pipefail
+          latest=$(ls -1t data/model-plaza-*.json | head -1)
+          python3 scripts/summarize.py "$latest" data/SUMMARY.md
+
+      - name: Commit if changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "无变化"
+            exit 0
+          fi
+          git commit -m "chore: 刷新模型与价格快照"
+          git push

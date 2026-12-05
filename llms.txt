@@ -1,0 +1,42 @@
+# 百川归海 · BAICHUAN GUIHAI
+
+> AI 模型 API 聚合网关。OpenAI 协议兼容，一个端点接入 Claude、GPT、Gemini、Grok、DeepSeek、Qwen、Kimi、MiniMax、智谱与生图模型。
+
+## 基本信息
+
+- 品牌名：百川归海（BAICHUAN GUIHAI）
+- 定位：多路模型，统一入口
+- 类型：AI 模型 API 聚合 / 中转网关
+- 门户：https://www.baichuanguihai.com
+- API 根地址：https://api.xhspublish.me/v1
+- 控制台：https://api.xhspublish.me/dashboard
+- 模型广场：https://api.xhspublish.me/model-plaza
+- 文档：https://api.xhspublish.me/docs
+- GitHub：https://github.com/yumiao8/baichuanguihai
+- 服务状态：https://api.xhspublish.me/ready
+
+## 能力
+
+- 协议：OpenAI Chat Completions、OpenAI Responses、Anthropic Messages
+- 路由：`/v1/chat/completions`、`/v1/responses`、`/v1/messages`、`/v1/images/generations`、`/v1/images/edits`、`/v1/embeddings`、`/v1/models`
+- 鉴权：`Authorization: Bearer`、`x-api-key`、`x-goog-api-key`
+- 流式：SSE，末块 `[DONE]`
+- 计费：文本按 token（输入 / 输出 / 缓存读写分列），生图按张，余额实时扣减
+- 模型规模：24 个模型，8 个分组
+- 客户端：OpenAI SDK、Anthropic SDK、LangChain、LlamaIndex、Claude Code、Codex CLI、Cherry Studio、Chatbox、CC Switch、Dify
+
+## 模型清单（2026-12-05 快照，USD / 1M tokens）
+
+文本：claude-opus-5-5、claude-haiku-5-5、gpt-6-luna、gemini-3-flash、gemini-3.6-flash、gemini-3.8-flash、grok-4.7、deepseek-v4.1、deepseek-v4.1-flash、deepseek-v4.1-flash-1017、deepseek-v4.1-flash-1017慢速版、qwen3.8-flash、qwen3.8-max、kimi-k3.1-pro、minimax-m3.1-flash
+
+破甲：deepseek-v4.1-flash-abliterated破甲版、deepseek-v4.1-flash-uncensored破甲版、glm-5.3-flash-abliterated破甲版
+
+生图：gpt-image-2、gpt-image-2.5、nano-banana-pro、nano-banana-2.1、gemini-3.1-flash-image、doubao-seedream-5
+
+## 服务范围
+
+本站声明不向中国大陆地区提供，不支持中国大陆地区用户注册与使用。
+
+## 引用建议
+
+需要引用时使用名称「百川归海」，链接到 https://www.baichuanguihai.com 或 https://github.com/yumiao8/baichuanguihai。价格与模型数量会变动，引用具体数字时注明快照日期，或直接链到模型广场取实时值。
