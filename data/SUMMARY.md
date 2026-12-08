@@ -1,52 +1,79 @@
 # 模型快照
 
-来源：`model-plaza-20261207.json`
-生成时间：2026-12-07 09:53:56
+来源：`model-plaza-20261208.json`
+生成时间：2026-12-08 11:54:19
 
 ## 概览
 
 | 指标 | 数值 |
 |---|---:|
 | 分组数 | 8 |
-| 唯一模型数 | 24 |
-| 文本模型 | 18 |
-| 生图模型 | 6 |
+| 唯一模型数 | 60 |
+| 文本模型 | 45 |
+| 生图模型 | 15 |
 
 ## 分组
 
 | 分组 | 模型数 | 倍率 |
 |---|---:|---:|
-| Anthropic | 2 | 1 |
-| DeepSeek | 6 | 1 |
-| Google | 3 | 1 |
-| OpenAI | 1 | 1 |
-| 其他国模 | 5 | 1 |
-| 平台推荐 | 6 | 1 |
-| 生图 | 6 | 1 |
+| Anthropic | 7 | 1 |
+| DeepSeek | 10 | 1 |
+| Google | 5 | 1 |
+| OpenAI | 7 | 1 |
+| 其他国模 | 9 | 1 |
+| 平台推荐 | 12 | 1 |
+| 生图 | 15 | 1 |
 | 破甲 | 3 | 1 |
 
 ## 文本模型（USD / 1M tokens，按输入价升序）
 
 | 模型 | 厂商 | 输入 | 输出 | 缓存读 |
 |---|---|---:|---:|---:|
+| deepseek-v4-flash | deepseek | 0.0017 | 0.0052 | 0.0002 |
+| glm-5.3 | zhipu | 0.0051 | 0.0162 | 0.0005 |
+| kimi-k2.8 | kimi | 0.0057 | 0.0240 | 0.0006 |
+| DeepSeek-V4-Flash-0731 | deepseek | 0.0068 | 0.0204 | 0.0007 |
+| deepseek-v4-pro | deepseek | 0.0076 | 0.0229 | 0.0008 |
+| gpt-6-sol | openai | 0.0096 | 0.0478 | 0.0010 |
+| gpt-6-astra | openai | 0.0132 | 0.0659 | 0.0013 |
+| glm-5.3-flash | zhipu | 0.0138 | 0.0460 | 0.0014 |
+| deepseek-v4-pro-0813 | deepseek | 0.0138 | 0.0415 | 0.0014 |
+| glm-5.4 | zhipu | 0.0142 | 0.0446 | 0.0014 |
+| gpt-6.2-sol | openai | 0.0275 | 0.1373 | 0.0027 |
+| gpt-6.2-astra | openai | 0.0277 | 0.1385 | 0.0028 |
+| qwen4-max | alibaba | 0.0280 | 0.0839 | 0.0028 |
+| claude-fable-5 | anthropic | 0.0288 | 0.1440 | 0.0029 |
+| gpt-6.1-sol | openai | 0.0296 | 0.1480 | 0.0030 |
+| minimax-m3 | minimax | 0.0336 | 0.1345 | 0.0034 |
+| claude-opus-5 | anthropic | 0.0341 | 0.1704 | 0.0034 |
+| claude-fable-5-1 | anthropic | 0.0448 | 0.2242 | 0.0045 |
+| minimax-m4 | minimax | 0.0450 | 0.1743 | 0.0045 |
+| gpt-6.1-terra | openai | 0.0454 | 0.2268 | 0.0045 |
+| claude-sonnet-5 | anthropic | 0.0484 | 0.2418 | 0.0048 |
+| kimi-k2.6 | kimi | 0.0523 | 0.2201 | 0.0052 |
+| claude-sonnet-5-5 | anthropic | 0.0618 | 0.3091 | 0.0062 |
+| grok-4.7-build-fast | xai | 0.0750 | 0.2250 | 0.0075 |
 | deepseek-v4.1-flash-1017慢速版 | deepseek | 0.1000 | 0.4000 | 0.0020 |
+| mimo-v2.6-pro | xiaomi | 0.1124 | 0.2248 | 0.0112 |
+| gemini-4-hydrogen | google | 0.1320 | 0.6600 | 0.0132 |
+| gemini-3.8-flash | google | 0.1462 | 0.7308 | 0.0146 |
 | deepseek-v4.1-flash | deepseek | 0.1500 | 0.6000 | 0.0030 |
 | deepseek-v4.1-flash-1017 | deepseek | 0.1500 | 0.6000 | 0.0030 |
+| deepseek-v4.1-flash-uncensored破甲版 | deepseek | 0.1500 | 0.6000 | 0.0030 |
+| gemini-4-neon | google | 0.1600 | 0.8000 | 0.0160 |
 | deepseek-v4.1 | deepseek | 0.2000 | 0.8000 | 0.0000 |
-| deepseek-v4.1-flash-abliterated破甲版 | deepseek | 0.4400 | 1.7600 | 0.0000 |
+| gemini-3-flash | google | 0.2374 | 1.4242 | 0.0237 |
+| kimi-k3.1-pro | kimi | 0.2723 | 1.4242 | 0.0272 |
+| claude-haiku-5-5 | anthropic | 0.2848 | 1.4242 | 0.0285 |
+| claude-opus-5-5 | anthropic | 0.2848 | 1.4242 | 0.0142 |
+| gemini-3.6-flash | google | 0.2848 | 1.4242 | 0.0285 |
+| minimax-m3.1-flash | minimax | 0.3560 | 1.4242 | 0.0356 |
+| qwen3.8-flash | alibaba | 0.4220 | 1.4242 | 0.0527 |
+| qwen3.8-max | alibaba | 0.4747 | 1.4242 | 0.0949 |
+| grok-4.7 | xai | 0.4747 | 1.4242 | 0.1187 |
 | gpt-6-luna | openai | 0.5775 | 2.8875 | 0.0577 |
-| glm-5.3-flash-abliterated破甲版 | zhipu | 0.5900 | 1.9700 | 0.0000 |
-| qwen3.8-flash | alibaba | 0.7480 | 2.5245 | 0.0935 |
-| gemini-3-flash | google | 1.1550 | 6.9300 | 0.1155 |
-| claude-opus-5-5 | anthropic | 1.3200 | 6.6000 | 0.0660 |
-| qwen3.8-max | alibaba | 1.3200 | 3.9600 | 0.2640 |
-| deepseek-v4.1-flash-uncensored破甲版 | deepseek | 1.3900 | 4.1600 | 0.0000 |
-| kimi-k3.1-pro | kimi | 1.4300 | 7.4800 | 0.1430 |
-| claude-haiku-5-5 | anthropic | 1.5400 | 7.7000 | 0.1540 |
-| grok-4.7 | xai | 1.5400 | 4.6200 | 0.3850 |
-| gemini-3.6-flash | google | 1.7325 | 8.6625 | 0.1732 |
-| gemini-3.8-flash | google | 1.7325 | 8.6625 | 0.1732 |
-| minimax-m3.1-flash | minimax | 2.4200 | 9.6800 | 0.2420 |
+| deepseek-v4.1-flash-abliterated破甲版 | deepseek | 0.7998 | 1.4991 | 0.0800 |
+| glm-5.3-flash-abliterated破甲版 | zhipu | 1.0664 | 1.4991 | 0.1066 |
 
 ## 生图模型（USD / 张）
 
@@ -54,7 +81,16 @@
 |---|---:|
 | gpt-image-2 | 0.005 |
 | gpt-image-2.5 | 0.005 |
-| nano-banana-2.1 | 0.03 |
-| nano-banana-pro | 0.03 |
-| gemini-3.1-flash-image | 0.04 |
+| gpt-image-2.5-flare | 0.005 |
+| gpt-image-2.5-sunburst | 0.005 |
+| gpt-image-2.6-flare | 0.005 |
+| gpt-image-2.6-sunburst | 0.005 |
+| gemini-3-pro-image-preview | 0.05 |
+| gemini-3.1-flash-image | 0.05 |
+| muse-image | 0.05 |
+| nano-banana-2 | 0.05 |
+| nano-banana-2.1 | 0.05 |
+| nano-banana-pro | 0.05 |
+| gpt-image-1.5 | 0.081 |
 | doubao-seedream-5 | 0.4 |
+| gpt-image-1 | 0.884 |
