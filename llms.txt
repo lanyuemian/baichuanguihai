@@ -10,7 +10,7 @@
 - 协议：OpenAI Chat Completions / Responses，Anthropic Messages
 - 鉴权：`Authorization: Bearer <key>`、`x-api-key`、`x-goog-api-key` 三种任选其一
 - 计费：1 美元额度 = 1 人民币，不乘汇率；文本按 token，生图按张；无月费门槛
-- 规模：57 个模型 / 8 个分组 / 10 家厂商（按分组去重）
+- 规模：57 个模型 / 8 个分组 / 10 家厂商（按分组去重，构建日快照）
 - 健康检查：https://api.xhspublish.me/ready（返回 ready 与 version，无需登录）
 - 示例模型：deepseek-v4.1-flash
 
