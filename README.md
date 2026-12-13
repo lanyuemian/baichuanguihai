@@ -11,7 +11,7 @@
 [![站点](https://img.shields.io/badge/门户-www.baichuanguihai.com-1f6feb?style=flat-square)](https://www.baichuanguihai.com)
 [![API](https://img.shields.io/badge/API-api.xhspublish.me-2dd4bf?style=flat-square)](https://api.xhspublish.me)
 [![运行状态](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.xhspublish.me%2Fready&query=ready&label=%E8%BF%90%E8%A1%8C%E7%8A%B6%E6%80%81&color=3fb950&style=flat-square)](https://api.xhspublish.me/ready)
-[![模型](https://img.shields.io/badge/模型广场-24%20models-58a6ff?style=flat-square)](https://api.xhspublish.me/model-plaza)
+[![模型](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E5%B9%BF%E5%9C%BA-59%20models-58a6ff?style=flat-square)](https://api.xhspublish.me/model-plaza)
 
 [快速开始](#快速开始) · [模型与价格](#模型与价格) · [接入方式](#接入方式) · [常见问题](#常见问题) · [接口与限额](docs/API.md)
 
@@ -106,26 +106,25 @@ console.log(resp.choices[0].message.content);
 
 ## 模型与价格
 
-完整清单见 [模型广场](https://api.xhspublish.me/model-plaza)（实时聚合，价格以页面为准）。下表为 **2026-12-05** 快照，单位 **USD / 1M tokens**。
+完整清单见 [模型广场](https://www.xhspublish.me/model-plaza)（实时聚合，价格以页面为准）。下表是「平台推荐」分组，单位 **元 / 1M tokens**。
 
-### 文本模型
+计费口径：实付按平台充值口径结算，**1 美元额度 = 1 人民币，不乘汇率**；下表就是实付单价。
+
+### 平台推荐
 
 | 模型 | 厂商 | 输入 | 输出 | 缓存读 |
 |---|---|---:|---:|---:|
-| `deepseek-v4.1-flash-1017慢速版` | DeepSeek | 0.1000 | 0.4000 | 0.0020 |
-| `deepseek-v4.1-flash` | DeepSeek | 0.1500 | 0.6000 | 0.0030 |
-| `deepseek-v4.1-flash-1017` | DeepSeek | 0.1500 | 0.6000 | 0.0030 |
+| `qwen4-max` | 阿里云 | 0.0280 | 0.0840 | 0.0028 |
+| `minimax-m3` | MiniMax | 0.0336 | 0.1345 | 0.0034 |
+| `minimax-m4` | MiniMax | 0.0450 | 0.1743 | 0.0045 |
+| `kimi-k2.6` | 月之暗面 | 0.0523 | 0.2201 | 0.0052 |
+| `grok-4.7-build-fast` | xAI | 0.0750 | 0.2250 | 0.0075 |
+| `mimo-v2.6-pro` | 小米 | 0.1124 | 0.2248 | 0.0112 |
+| `gemini-3.8-flash` | Google | 0.1462 | 0.7308 | 0.0146 |
 | `deepseek-v4.1` | DeepSeek | 0.2000 | 0.8000 | — |
+| `claude-haiku-5-5` | Anthropic | 0.2848 | 1.4242 | 0.0285 |
+| `grok-4.7` | xAI | 0.4747 | 1.4242 | 0.1187 |
 | `gpt-6-luna` | OpenAI | 0.5775 | 2.8875 | 0.0578 |
-| `qwen3.8-flash` | 阿里 | 0.7480 | 2.5245 | 0.0935 |
-| `gemini-3-flash` | Google | 1.1550 | 6.9300 | 0.1155 |
-| `claude-opus-5-5` | Anthropic | 1.3200 | 6.6000 | 0.0660 |
-| `qwen3.8-max` | 阿里 | 1.3200 | 3.9600 | 0.2640 |
-| `claude-haiku-5-5` | Anthropic | 1.5400 | 7.7000 | 0.1540 |
-| `grok-4.7` | xAI | 1.5400 | 4.6200 | 0.3850 |
-| `kimi-k3.1-pro` | Kimi | 1.4300 | 7.4800 | 0.1430 |
-| `gemini-3.6-flash` / `gemini-3.8-flash` | Google | 1.7325 | 8.6625 | 0.1733 |
-| `minimax-m3.1-flash` | MiniMax | 2.4200 | 9.6800 | 0.2420 |
 
 ### 破甲（无审查）与生图
 

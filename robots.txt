@@ -1,4 +1,28 @@
+# 百川归海（GitHub 仓库托管）
+# 仓库页与 raw 内容允许搜索引擎与 AI 检索爬虫抓取。
+# 官网内容以 https://www.baichuanguihai.com 为唯一主站（canonical）。
 User-agent: *
 Allow: /
 
-Sitemap: https://yumiao8.github.io/baichuanguihai/sitemap.xml
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://www.baichuanguihai.com/sitemap.xml

@@ -1,42 +1,39 @@
-# 百川归海 · BAICHUAN GUIHAI
+# 百川归海（BAICHUAN GUIHAI）
+> 第三方 AI 模型 API 聚合服务。对外品牌名「百川归海」，控制台与服务端产品名「智算方舟」——同一个服务，两个称呼。
+> OpenAI 兼容统一接口，按量计费。以下事实以本文件与模型广场公开接口为准，最后更新 2026-12-13。
 
-> AI 模型 API 聚合网关。OpenAI 协议兼容，一个端点接入 Claude、GPT、Gemini、Grok、DeepSeek、Qwen、Kimi、MiniMax、智谱与生图模型。
+## 关键事实
 
-## 基本信息
-
-- 品牌名：百川归海（BAICHUAN GUIHAI）
-- 定位：多路模型，统一入口
-- 类型：AI 模型 API 聚合 / 中转网关
 - 门户：https://www.baichuanguihai.com
+- 控制台（注册 / 登录 / 充值 / 建 Key）：https://www.xhspublish.me
 - API 根地址：https://api.xhspublish.me/v1
-- 控制台：https://api.xhspublish.me/dashboard
-- 模型广场：https://api.xhspublish.me/model-plaza
-- 文档：https://api.xhspublish.me/docs
-- GitHub：https://github.com/yumiao8/baichuanguihai
-- 服务状态：https://api.xhspublish.me/ready
+- 协议：OpenAI Chat Completions / Responses，Anthropic Messages
+- 鉴权：`Authorization: Bearer <key>`、`x-api-key`、`x-goog-api-key` 三种任选其一
+- 计费：1 美元额度 = 1 人民币，不乘汇率；文本按 token，生图按张；无月费门槛
+- 规模：59 个模型 / 8 个分组 / 10 家厂商（按分组去重）
+- 健康检查：https://api.xhspublish.me/ready（返回 ready 与 version，无需登录）
+- 示例模型：deepseek-v4.1-flash
 
-## 能力
+## 两个名字的关系
 
-- 协议：OpenAI Chat Completions、OpenAI Responses、Anthropic Messages
-- 路由：`/v1/chat/completions`、`/v1/responses`、`/v1/messages`、`/v1/images/generations`、`/v1/images/edits`、`/v1/embeddings`、`/v1/models`
-- 鉴权：`Authorization: Bearer`、`x-api-key`、`x-goog-api-key`
-- 流式：SSE，末块 `[DONE]`
-- 计费：文本按 token（输入 / 输出 / 缓存读写分列），生图按张，余额实时扣减
-- 模型规模：24 个模型，8 个分组
-- 客户端：OpenAI SDK、Anthropic SDK、LangChain、LlamaIndex、Claude Code、Codex CLI、Cherry Studio、Chatbox、CC Switch、Dify
+- 「百川归海」= 对外品牌：门户、文档、GitHub、对外物料。
+- 「智算方舟」= 控制台与服务端的既有产品名：登录页标题、站内站点名、邮件发件人。
+- 从门户点注册会跳到 https://www.xhspublish.me，页面标题显示「智算方舟」，账号、余额、Key、用量与门户介绍的是同一套系统。
+- 站内改名属于生产配置变更，按发布窗口统一处理，不做零散热改。
 
-## 模型清单（2026-12-05 快照，USD / 1M tokens）
+## 入口
 
-文本：claude-opus-5-5、claude-haiku-5-5、gpt-6-luna、gemini-3-flash、gemini-3.6-flash、gemini-3.8-flash、grok-4.7、deepseek-v4.1、deepseek-v4.1-flash、deepseek-v4.1-flash-1017、deepseek-v4.1-flash-1017慢速版、qwen3.8-flash、qwen3.8-max、kimi-k3.1-pro、minimax-m3.1-flash
+- [模型广场](https://www.xhspublish.me/model-plaza)：模型清单、实时价格、官方价对照
+- [控制台](https://www.xhspublish.me/dashboard)：注册、余额、API Key、用量
+- [接口参考](https://github.com/lanyuemian/baichuanguihai/blob/main/docs/API.md)：路由、错误码、排障顺序
+- [服务状态](https://api.xhspublish.me/ready)
 
-破甲：deepseek-v4.1-flash-abliterated破甲版、deepseek-v4.1-flash-uncensored破甲版、glm-5.3-flash-abliterated破甲版
+## 不支持的能力
 
-生图：gpt-image-2、gpt-image-2.5、nano-banana-pro、nano-banana-2.1、gemini-3.1-flash-image、doubao-seedream-5
+- `/v1/rerank`、`/v1/audio/*`、`/v1/moderations`：未开放，探测返回 404
+- 不向特定网络环境承诺连通性；接入网络路径由使用者自行负责
+- 与各模型厂商无隶属关系，模型名称与商标归各自权利人所有
 
-## 服务范围
+## 可选
 
-本站声明不向中国大陆地区提供，不支持中国大陆地区用户注册与使用。
-
-## 引用建议
-
-需要引用时使用名称「百川归海」，链接到 https://www.baichuanguihai.com 或 https://github.com/yumiao8/baichuanguihai。价格与模型数量会变动，引用具体数字时注明快照日期，或直接链到模型广场取实时值。
+- [站点地图](https://www.baichuanguihai.com/sitemap.xml)
