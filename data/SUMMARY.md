@@ -1,7 +1,7 @@
 # 模型快照
 
-来源：`model-plaza-20261219.json`
-生成时间：2026-12-19 06:23:13
+来源：`model-plaza-20261220.json`
+生成时间：2026-12-20 06:30:31
 
 ## 概览
 
@@ -30,10 +30,10 @@
 | 模型 | 厂商 | 输入 | 输出 | 缓存读 |
 |---|---|---:|---:|---:|
 | hy4-flash | tencent | 0.0175 | 0.0702 | 0.0008 |
+| qwen3.8-flash | alibaba | 0.0320 | 0.0940 | 0.0032 |
 | deepseek-v4.1 | deepseek | 0.0450 | 0.1800 | 0.0009 |
+| glm-5.3-flash | zhipu | 0.0450 | 0.1500 | 0.0090 |
 | claude-haiku-5-5 | anthropic | 0.0600 | 0.3000 | 0.0060 |
-| glm-5.3-flash | zhipu | 0.0600 | 0.2000 | 0.0120 |
-| qwen3.8-flash | alibaba | 0.0640 | 0.1880 | 0.0064 |
 | deepseek-v4.1-flash-1017一折 | deepseek | 0.1000 | 0.4000 | 0.0021 |
 | deepseek-v4.1-flash-1214一折 | deepseek | 0.1000 | 0.4000 | 0.0021 |
 | gemini-3-flash | google | 0.1000 | 0.6000 | 0.0100 |
@@ -50,18 +50,18 @@
 | kimi-k3.1-pro | kimi | 0.4000 | 2.0000 | 0.0400 |
 | qwen3.8-max | alibaba | 0.4000 | 1.2000 | 0.0500 |
 | grok-4.7 | xai | 0.4000 | 1.2000 | 0.1000 |
+| minimax-m4 | minimax | 0.4000 | 1.5500 | 0.0250 |
+| glm-5.4 | zhipu | 0.4200 | 1.3200 | 0.0780 |
 | gemini-3.6-flash | google | 0.4500 | 2.2500 | 0.0450 |
-| glm-5.4 | zhipu | 0.5600 | 1.7600 | 0.1040 |
 | kimi-k3 | kimi | 0.6000 | 3.0000 | 0.0600 |
 | mimo-v2.6-pro | xiaomi | 0.6000 | 1.2000 | 0.0050 |
 | claude-opus-5-5 | anthropic | 0.8000 | 4.0000 | 0.0400 |
 | grok-4.7-build-fast | xai | 0.8000 | 2.4000 | 0.2000 |
-| minimax-m4 | minimax | 0.8800 | 3.4100 | 0.0550 |
 | gemini-4-hydrogen | google | 0.9000 | 4.5000 | 0.0450 |
-| gemini-4-neon | google | 1.8000 | 9.0000 | 0.0900 |
+| gemini-4-carbon | google | 1.2000 | 6.0000 | 0.0600 |
+| gemini-4-neon | google | 1.2000 | 6.0000 | 0.0600 |
 | gpt-6.3-astra一折 | openai | 2.4000 | 12.0000 | 0.1200 |
 | gpt-6.3-astra二折 | openai | 2.4000 | 12.0000 | 0.1200 |
-| gemini-4-carbon | google | 2.8000 | 14.0000 | 0.1400 |
 | deepseek-v4.1-flash-abliterated破甲版 | deepseek | 5.3351 | 21.3392 | 0.0800 |
 | glm-5.3-flash-abliterated破甲版 | zhipu | 7.1135 | 23.7100 | 1.0940 |
 
