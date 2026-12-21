@@ -1,7 +1,7 @@
 # 模型快照
 
-来源：`model-plaza-20261220.json`
-生成时间：2026-12-20 06:30:31
+来源：`model-plaza-20261221.json`
+生成时间：2026-12-21 07:20:47
 
 ## 概览
 
@@ -30,19 +30,20 @@
 | 模型 | 厂商 | 输入 | 输出 | 缓存读 |
 |---|---|---:|---:|---:|
 | hy4-flash | tencent | 0.0175 | 0.0702 | 0.0008 |
+| glm-5.3-flash | zhipu | 0.0300 | 0.1000 | 0.0060 |
 | qwen3.8-flash | alibaba | 0.0320 | 0.0940 | 0.0032 |
 | deepseek-v4.1 | deepseek | 0.0450 | 0.1800 | 0.0009 |
-| glm-5.3-flash | zhipu | 0.0450 | 0.1500 | 0.0090 |
 | claude-haiku-5-5 | anthropic | 0.0600 | 0.3000 | 0.0060 |
 | deepseek-v4.1-flash-1017一折 | deepseek | 0.1000 | 0.4000 | 0.0021 |
 | deepseek-v4.1-flash-1214一折 | deepseek | 0.1000 | 0.4000 | 0.0021 |
 | gemini-3-flash | google | 0.1000 | 0.6000 | 0.0100 |
 | minimax-m3.1-flash | minimax | 0.1050 | 0.4200 | 0.0105 |
+| qwen3.8-omni-flash | alibaba | 0.1350 | 0.4230 | 0.0135 |
 | minimax-m3 | minimax | 0.1500 | 0.6000 | 0.0300 |
 | deepseek-v4.1-flash-1017二折 | deepseek | 0.2000 | 0.8000 | 0.0041 |
 | deepseek-v4.1-flash-1214二折 | deepseek | 0.2000 | 0.8000 | 0.0041 |
 | step-5-preview | other | 0.2000 | 0.5400 | 0.0100 |
-| qwen3.8-omni-flash | alibaba | 0.2100 | 0.6580 | 0.0210 |
+| minimax-m4 | minimax | 0.2400 | 0.9300 | 0.0150 |
 | glm-5.3 | zhipu | 0.2800 | 0.8800 | 0.0520 |
 | qwen4-max | alibaba | 0.3000 | 0.9000 | 0.0150 |
 | gemini-3.8-flash | google | 0.3750 | 1.8750 | 0.0375 |
@@ -50,16 +51,15 @@
 | kimi-k3.1-pro | kimi | 0.4000 | 2.0000 | 0.0400 |
 | qwen3.8-max | alibaba | 0.4000 | 1.2000 | 0.0500 |
 | grok-4.7 | xai | 0.4000 | 1.2000 | 0.1000 |
-| minimax-m4 | minimax | 0.4000 | 1.5500 | 0.0250 |
 | glm-5.4 | zhipu | 0.4200 | 1.3200 | 0.0780 |
 | gemini-3.6-flash | google | 0.4500 | 2.2500 | 0.0450 |
+| gemini-4-neon | google | 0.6000 | 3.0000 | 0.0300 |
 | kimi-k3 | kimi | 0.6000 | 3.0000 | 0.0600 |
 | mimo-v2.6-pro | xiaomi | 0.6000 | 1.2000 | 0.0050 |
 | claude-opus-5-5 | anthropic | 0.8000 | 4.0000 | 0.0400 |
 | grok-4.7-build-fast | xai | 0.8000 | 2.4000 | 0.2000 |
 | gemini-4-hydrogen | google | 0.9000 | 4.5000 | 0.0450 |
 | gemini-4-carbon | google | 1.2000 | 6.0000 | 0.0600 |
-| gemini-4-neon | google | 1.2000 | 6.0000 | 0.0600 |
 | gpt-6.3-astra一折 | openai | 2.4000 | 12.0000 | 0.1200 |
 | gpt-6.3-astra二折 | openai | 2.4000 | 12.0000 | 0.1200 |
 | deepseek-v4.1-flash-abliterated破甲版 | deepseek | 5.3351 | 21.3392 | 0.0800 |
@@ -80,6 +80,6 @@
 | muse-image | 0.05 |
 | nano-banana-2 | 0.05 |
 | nano-banana-2.1 | 0.05 |
-| nano-banana-pro | 0.05 |
 | nano-banana | 0.0534 |
-| doubao-seedream-5 | 0.4 |
+| nano-banana-pro | 0.095 |
+| doubao-seedream-5 | 0.52 |
