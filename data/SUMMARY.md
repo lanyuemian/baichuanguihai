@@ -1,7 +1,7 @@
 # 模型快照
 
-来源：`model-plaza-20261221.json`
-生成时间：2026-12-21 07:20:47
+来源：`model-plaza-20261222.json`
+生成时间：2026-12-22 07:37:08
 
 ## 概览
 
@@ -60,7 +60,7 @@
 | grok-4.7-build-fast | xai | 0.8000 | 2.4000 | 0.2000 |
 | gemini-4-hydrogen | google | 0.9000 | 4.5000 | 0.0450 |
 | gemini-4-carbon | google | 1.2000 | 6.0000 | 0.0600 |
-| gpt-6.3-astra一折 | openai | 2.4000 | 12.0000 | 0.1200 |
+| gpt-6.3-astra一折 | openai | 1.6000 | 8.0000 | 0.0800 |
 | gpt-6.3-astra二折 | openai | 2.4000 | 12.0000 | 0.1200 |
 | deepseek-v4.1-flash-abliterated破甲版 | deepseek | 5.3351 | 21.3392 | 0.0800 |
 | glm-5.3-flash-abliterated破甲版 | zhipu | 7.1135 | 23.7100 | 1.0940 |
