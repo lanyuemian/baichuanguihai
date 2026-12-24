@@ -1,15 +1,15 @@
 # 模型快照
 
-来源：`model-plaza-20261223.json`
-生成时间：2026-12-23 07:19:55
+来源：`model-plaza-20261224.json`
+生成时间：2026-12-24 07:29:13
 
 ## 概览
 
 | 指标 | 数值 |
 |---|---:|
 | 分组数 | 8 |
-| 唯一模型数 | 49 |
-| 文本模型 | 35 |
+| 唯一模型数 | 48 |
+| 文本模型 | 34 |
 | 生图模型 | 14 |
 
 ## 分组
@@ -18,7 +18,7 @@
 |---|---:|---:|
 | Anthropic | 3 | 1 |
 | DeepSeek | 6 | 1 |
-| Google | 6 | 1 |
+| Google | 5 | 1 |
 | OpenAI | 2 | 1 |
 | 其他国模 | 12 | 1 |
 | 平台推荐 | 9 | 1 |
@@ -37,7 +37,6 @@
 | minimax-m3.1-flash | minimax | 0.0750 | 0.3000 | 0.0075 |
 | deepseek-v4.1-flash-1017一折 | deepseek | 0.1000 | 0.4000 | 0.0021 |
 | deepseek-v4.1-flash-1214一折 | deepseek | 0.1000 | 0.4000 | 0.0021 |
-| gemini-3-flash | google | 0.1000 | 0.6000 | 0.0100 |
 | qwen3.8-omni-flash | alibaba | 0.1350 | 0.4230 | 0.0135 |
 | minimax-m3 | minimax | 0.1500 | 0.6000 | 0.0300 |
 | deepseek-v4.1-flash-1017二折 | deepseek | 0.2000 | 0.8000 | 0.0041 |
@@ -76,10 +75,10 @@
 | gpt-image-2.6-flare | 0.005 |
 | gpt-image-2.6-sunburst | 0.005 |
 | gemini-3-pro-image-preview | 0.05 |
-| gemini-3.1-flash-image | 0.05 |
 | muse-image | 0.05 |
-| nano-banana-2 | 0.05 |
 | nano-banana-2.1 | 0.05 |
 | nano-banana | 0.0534 |
+| gemini-3.1-flash-image | 0.07 |
+| nano-banana-2 | 0.07 |
 | nano-banana-pro | 0.095 |
 | doubao-seedream-5 | 0.52 |
