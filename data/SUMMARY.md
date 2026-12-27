@@ -1,15 +1,15 @@
 # 模型快照
 
-来源：`model-plaza-20261226.json`
-生成时间：2026-12-26 07:21:15
+来源：`model-plaza-20261227.json`
+生成时间：2026-12-27 07:20:29
 
 ## 概览
 
 | 指标 | 数值 |
 |---|---:|
 | 分组数 | 8 |
-| 唯一模型数 | 50 |
-| 文本模型 | 36 |
+| 唯一模型数 | 47 |
+| 文本模型 | 33 |
 | 生图模型 | 14 |
 
 ## 分组
@@ -17,13 +17,13 @@
 | 分组 | 模型数 | 倍率 |
 |---|---:|---:|
 | Anthropic | 3 | 1 |
-| DeepSeek | 8 | 1 |
+| DeepSeek | 4 | 1 |
 | Google | 5 | 1 |
 | OpenAI | 2 | 1 |
 | 其他国模 | 12 | 1 |
-| 平台推荐 | 9 | 1 |
+| 平台推荐 | 8 | 1 |
 | 生图 | 14 | 1 |
-| 破甲 | 2 | 1 |
+| 破甲 | 3 | 1 |
 
 ## 文本模型（USD / 1M tokens，按输入价升序）
 
@@ -32,19 +32,16 @@
 | hy4-flash | tencent | 0.0070 | 0.0281 | 0.0003 |
 | glm-5.3-flash | zhipu | 0.0300 | 0.1000 | 0.0060 |
 | qwen3.8-flash | alibaba | 0.0320 | 0.0940 | 0.0032 |
-| deepseek-v4.1 | deepseek | 0.0450 | 0.1800 | 0.0009 |
 | claude-haiku-5-5 | anthropic | 0.0600 | 0.3000 | 0.0060 |
 | minimax-m3.1-flash | minimax | 0.0750 | 0.3000 | 0.0075 |
-| deepseek-v4.1-flash-1017一折 | deepseek | 0.1000 | 0.4000 | 0.0021 |
+| deepseek-v4.1-flash-uncensored | deepseek | 0.0880 | 0.2640 | 0.0028 |
 | deepseek-v4.1-flash-1214一折 | deepseek | 0.1000 | 0.4000 | 0.0021 |
 | qwen3.8-omni-flash | alibaba | 0.1350 | 0.4230 | 0.0135 |
 | minimax-m3 | minimax | 0.1500 | 0.6000 | 0.0300 |
-| deepseek-v4.1-flash-1017二折 | deepseek | 0.2000 | 0.8000 | 0.0041 |
 | deepseek-v4.1-flash-1214二折 | deepseek | 0.2000 | 0.8000 | 0.0041 |
 | step-5-preview | other | 0.2000 | 0.5400 | 0.0100 |
 | minimax-m4 | minimax | 0.2400 | 0.9300 | 0.0150 |
 | glm-5.3 | zhipu | 0.2800 | 0.8800 | 0.0520 |
-| deepseek-v4.1-flash-1017三折 | deepseek | 0.3000 | 1.2000 | 0.0063 |
 | deepseek-v4.1-flash-1214三折 | deepseek | 0.3000 | 1.2000 | 0.0063 |
 | gemini-3.8-flash | google | 0.3000 | 1.5000 | 0.0300 |
 | claude-sonnet-5-5 | anthropic | 0.4000 | 2.0000 | 0.0200 |
@@ -63,7 +60,7 @@
 | gemini-4-hydrogen | google | 0.9000 | 4.5000 | 0.0450 |
 | gemini-4-carbon | google | 1.2000 | 6.0000 | 0.0600 |
 | gpt-6.3-astra二折 | openai | 1.6000 | 8.0000 | 0.0800 |
-| deepseek-v4.1-flash-abliterated破甲版 | deepseek | 5.3351 | 21.3392 | 0.0800 |
+| deepseek-v4.1-flash-abliterated破甲版 | deepseek | 2.6676 | 10.6696 | 0.0400 |
 | glm-5.3-flash-abliterated破甲版 | zhipu | 7.1135 | 23.7100 | 1.0940 |
 
 ## 生图模型（USD / 张）
