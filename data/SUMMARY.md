@@ -1,16 +1,16 @@
 # 模型快照
 
-来源：`model-plaza-20261228.json`
-生成时间：2026-12-28 08:16:21
+来源：`model-plaza-20261229.json`
+生成时间：2026-12-29 08:24:42
 
 ## 概览
 
 | 指标 | 数值 |
 |---|---:|
 | 分组数 | 8 |
-| 唯一模型数 | 47 |
+| 唯一模型数 | 44 |
 | 文本模型 | 33 |
-| 生图模型 | 14 |
+| 生图模型 | 11 |
 
 ## 分组
 
@@ -22,7 +22,7 @@
 | OpenAI | 2 | 1 |
 | 其他国模 | 12 | 1 |
 | 平台推荐 | 8 | 1 |
-| 生图 | 14 | 1 |
+| 生图 | 11 | 1 |
 | 破甲 | 3 | 1 |
 
 ## 文本模型（USD / 1M tokens，按输入价升序）
@@ -67,17 +67,14 @@
 
 | 模型 | 单价 |
 |---|---:|
-| gpt-image-2 | 0.005 |
-| gpt-image-2.5 | 0.005 |
-| gpt-image-2.5-flare | 0.005 |
-| gpt-image-2.5-sunburst | 0.005 |
-| gpt-image-2.6-flare | 0.005 |
-| gpt-image-2.6-sunburst | 0.005 |
-| gemini-3-pro-image-preview | 0.05 |
-| nano-banana | 0.0534 |
-| gemini-3.1-flash-image | 0.07 |
-| nano-banana-2 | 0.07 |
-| nano-banana-2.1 | 0.08 |
-| nano-banana-pro | 0.095 |
-| muse-image | 0.12 |
-| doubao-seedream-5 | 0.52 |
+| gpt-image-2.6-flare | 0.002 |
+| gpt-image-2.5-flare | 0.0023 |
+| gpt-image-2.5-sunburst | 0.0023 |
+| gpt-image-2.6-sunburst | 0.0023 |
+| gpt-image-2 | 0.0028 |
+| gpt-image-2.5 | 0.0033 |
+| nano-banana-2 | 0.063 |
+| gemini-3.1-flash-image | 0.082 |
+| nano-banana-2.1 | 0.09 |
+| nano-banana-pro | 0.134 |
+| doubao-seedream-5 | 0.494 |
